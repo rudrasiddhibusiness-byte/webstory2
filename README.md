@@ -104,6 +104,17 @@
     </amp-story-page>
 
 </amp-story>
+<!-- GA4 Tracking -->
+<amp-analytics type="gtag" data-credentials="include">
+  <script type="application/json">
+  {
+    "vars": {
+      "gtag_id": "G-LYX4HWRKZ8",
+      "config": { "G-LYX4HWRKZ8": { "groups": "default" } }
+    }
+  }
+  </script>
+</amp-analytics>
 
 </body>
 </html>
